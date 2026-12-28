@@ -1,0 +1,35 @@
+[Script Info]
+Title: REDLINE demo v3 captions
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Noto Sans,46,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,3,2,0,2,120,120,44,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:07.56,Cap,,0,0,0,,REDLINE — the contest agents that remember every trap.
+Dialogue: 0,0:00:07.71,0:00:15.85,Cap,,0,0,0,,Four agents, one shared Meko datapack, live on Meko Cloud.
+Dialogue: 0,0:00:16.00,0:00:26.16,Cap,,0,0,0,,Every night, 14 contest pages. The naive pipeline stuffs everything
+Dialogue: 0,0:00:26.31,0:00:35.85,Cap,,0,0,0,,into every agent's prompt: 929,976 tokens, zero lessons shared.
+Dialogue: 0,0:00:36.00,0:00:46.38,Cap,,0,0,0,,The traps are single clauses: a fee, a wallet, your chat transcripts,
+Dialogue: 0,0:00:46.53,0:00:55.85,Cap,,0,0,0,,a rights grab. The rulebook is retrievable datapack knowledge.
+Dialogue: 0,0:00:56.00,0:01:06.50,Cap,,0,0,0,,Scout, Auditor, Economist, Reviewer hand off through one datapack.
+Dialogue: 0,0:01:06.65,0:01:15.85,Cap,,0,0,0,,Every decision cites its clause. Missing facts become ASK.
+Dialogue: 0,0:01:16.00,0:01:24.28,Cap,,0,0,0,,Same decisions, same 100 percent accuracy —
+Dialogue: 0,0:01:24.43,0:01:35.85,Cap,,0,0,0,,97.2 percent fewer context tokens. Raw results in the repo.
+Dialogue: 0,0:01:36.00,0:01:46.63,Cap,,0,0,0,,A trap the rulebook doesn't know gets missed once, written to memory,
+Dialogue: 0,0:01:46.78,0:01:55.85,Cap,,0,0,0,,promoted to shared knowledge — caught by a brand-new agent.
+Dialogue: 0,0:01:56.00,0:02:07.41,Cap,,0,0,0,,This ran live on Meko Cloud: five memories added and promoted,
+Dialogue: 0,0:02:07.56,0:02:17.85,Cap,,0,0,0,,the lesson recalled by context_search, benchmark stored.
+Dialogue: 0,0:02:18.00,0:02:27.70,Cap,,0,0,0,,The app judges open: fixture mode, clearly labelled,
+Dialogue: 0,0:02:27.85,0:02:35.85,Cap,,0,0,0,,no account needed to replay every decision.
+Dialogue: 0,0:02:36.00,0:02:45.12,Cap,,0,0,0,,Not a mock: the raw live-run log ships in the repo,
+Dialogue: 0,0:02:45.27,0:02:55.85,Cap,,0,0,0,,and the console shows 7 memories, 5 collective, 1 artifact.
+Dialogue: 0,0:02:56.00,0:03:06.65,Cap,,0,0,0,,Conversations, memory, learning, knowledge, artifacts, traces —
+Dialogue: 0,0:03:06.80,0:03:13.85,Cap,,0,0,0,,every part of the datapack is doing a job.
+Dialogue: 0,0:03:14.00,0:03:25.03,Cap,,0,0,0,,Stated plainly: deterministic agents, synthetic data, estimated tokens.
+Dialogue: 0,0:03:25.18,0:03:33.85,Cap,,0,0,0,,REDLINE — a trap learned once is never fallen for again.

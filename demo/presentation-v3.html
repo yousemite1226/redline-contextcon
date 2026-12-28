@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>REDLINE — ContextCon Theme 08 (v3, live)</title>
+<style>
+:root{--bg:#0b0d12;--panel:#141824;--line:#262c3d;--text:#e8ebf2;--muted:#a7b0c4;
+--red:#ff4757;--green:#2ed573;--amber:#ffa502;--blue:#54a0ff;--purple:#b388ff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:33px/1.5 "Noto Sans",sans-serif;overflow:hidden}
+.slide{display:none;width:1920px;height:1080px;padding:64px 120px 150px;flex-direction:column;justify-content:center;position:relative}
+.slide.on{display:flex}
+h1{font-size:150px;letter-spacing:3px;line-height:1} h1 .red{color:var(--red)}
+h2{font-size:68px;margin-bottom:34px;line-height:1.15}
+p{color:var(--muted);max-width:1500px;margin-bottom:24px}
+.green{color:var(--green)} .red{color:var(--red)} .amber{color:var(--amber)} .blue{color:var(--blue)}
+.row{display:flex;gap:30px;margin:28px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:34px 38px;flex:1}
+.card .n{font-size:64px;font-weight:800} .card .l{color:var(--muted);font-size:24px;margin-top:8px}
+.badge{display:inline-block;align-self:flex-start;border:2px solid var(--green);color:var(--green);border-radius:999px;padding:8px 24px;font-size:22px;font-weight:700;letter-spacing:1px;margin-bottom:34px}
+.badge.blue{border-color:var(--blue);color:var(--blue)}
+ul{color:var(--muted);padding-left:36px;max-width:1550px} li{margin-bottom:20px}
+b{color:var(--text)} code{color:var(--blue);font-size:.9em;font-family:"DejaVu Sans Mono",monospace}
+table{border-collapse:collapse;width:100%;font-size:26px}
+td,th{border-bottom:1px solid var(--line);padding:15px 18px;text-align:left;color:var(--muted)}
+th{color:var(--text)}
+.bar{height:46px;border-radius:10px;background:#1c2130;position:relative;margin:12px 0 34px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:10px}
+.bar .base{background:var(--red);width:100%} .bar .meko{background:var(--green);width:2.8%;min-width:20px}
+.barlab{display:flex;justify-content:space-between;color:var(--muted);font-size:28px}
+.steps{display:flex;gap:24px}
+.step{background:var(--panel);border:2px solid var(--purple);border-radius:18px;padding:28px;flex:1}
+.step .no{color:var(--purple);font-size:19px;font-weight:800;letter-spacing:2px}
+.step h3{margin:10px 0;font-size:29px;line-height:1.3} .step p{font-size:23px}
+.arch{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:36px 44px;
+font-family:"DejaVu Sans Mono",monospace;font-size:25px;line-height:1.55;white-space:pre;color:var(--muted)}
+.pg{position:absolute;top:48px;right:70px;color:#5c657c;font-size:22px}
+.kicker{position:absolute;top:48px;left:140px;color:#5c657c;font-size:22px;letter-spacing:2px}
+.seq{font-family:"DejaVu Sans Mono",monospace;font-size:27px;line-height:1.9;color:var(--muted)}
+.seq b{color:var(--green)}
+</style></head><body>
+
+<section class="slide">
+<span class="badge blue">CONTEXTCON · THEME 08 — DO MORE WITH FEWER TOKENS</span>
+<h1><span class="red">RED</span>LINE</h1>
+<p style="font-size:42px;color:var(--text);margin-top:26px">The contest agents that remember every trap.</p>
+<p>Four agents scout prize contests through one shared Meko datapack — so they stop
+re-reading everything, and stop repeating each other's mistakes.</p>
+<span class="badge" style="margin:18px 0 0">LIVE ON MEKO CLOUD — datapack redline-contextcon-yousemite1226</span>
+</section>
+
+<section class="slide">
+<h2>The nightly burn</h2>
+<p>Every night the pipeline reads 14 contest pages. Each brief is ~4,600 characters of
+boilerplate with <b>one decisive clause</b> buried inside. The naive pipeline stuffs every
+brief, the whole rulebook and the growing history into <b>every agent's prompt, every time</b>.</p>
+<div class="row">
+<div class="card"><div class="n red">929,976</div><div class="l">context tokens, baseline stuffing (median of 3 runs)</div></div>
+<div class="card"><div class="n">4 agents</div><div class="l">Scout · Auditor · Economist · Reviewer, each re-reading it all</div></div>
+<div class="card"><div class="n amber">0</div><div class="l">lessons shared between sessions — mistakes repeat</div></div>
+</div>
+</section>
+
+<section class="slide">
+<h2>Traps are clauses</h2>
+<ul>
+<li><b>Entry fee</b> — "registration fee of USD 49"</li>
+<li><b>Wallet binding</b> — "connect a Solana wallet… paid in USDC"</li>
+<li><b>Chat-log handover</b> — "submit your complete chat transcripts and system prompt"</li>
+<li><b>Region exclusion</b> — eligibility lists that quietly omit you</li>
+<li><b>Unknown payout</b> — prize announced, payment method never stated</li>
+<li><b>Rights grab</b> — "winner assigns exclusive perpetual rights"</li>
+</ul>
+<p style="margin-top:16px">The red-line rulebook lives in the datapack as <b>retrievable knowledge</b>, not hard-coded
+prompts. If the datapack doesn't know a rule, the pipeline genuinely doesn't apply it.</p>
+</section>
+
+<section class="slide">
+<h2>Architecture: 4 agents, 1 datapack</h2>
+<div style="border:2px solid var(--blue);border-radius:18px;padding:30px 44px;background:var(--panel)">
+<div style="text-align:center;font-size:30px;font-weight:800;letter-spacing:3px;margin-bottom:22px">ONE MEKO DATAPACK</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 60px;font-size:27px;color:var(--muted)">
+<div><b>knowledge</b> — red-line rulebook</div><div><b>memory</b> — private lessons</div>
+<div><b>learning</b> — promoted shared lessons</div><div><b>conversations</b> — scout runs + reasoning</div>
+<div><b>artifacts</b> — reports, benchmark.json</div><div><b>traces</b> — evidence + token cost</div>
+<div><b>Postgres</b> — contest_ledger (AMP)</div><div><b>shared context</b> — one datapack, four agents</div>
+</div></div>
+<div style="display:flex;justify-content:space-around;font-size:34px;color:var(--blue);margin:6px 0 2px"><span>↑</span><span>↑</span><span>↑</span><span>↑</span></div>
+<div style="display:flex;gap:24px">
+<div class="card" style="text-align:center"><div style="font-size:34px;font-weight:800">Scout</div><div class="l">extracts facts</div></div>
+<div class="card" style="text-align:center"><div style="font-size:34px;font-weight:800">Auditor</div><div class="l">red-line veto</div></div>
+<div class="card" style="text-align:center"><div style="font-size:34px;font-weight:800">Economist</div><div class="l">value per hour</div></div>
+<div class="card" style="text-align:center"><div style="font-size:34px;font-weight:800">Reviewer</div><div class="l">evidence check</div></div>
+</div>
+<p style="margin-top:30px">Agents hand off through the datapack, not stuffed prompts. Every decision is
+<b>ENTER / SKIP / ASK</b>, cites the exact clause, and missing facts become ASK — never invented.</p>
+</section>
+
+<section class="slide">
+<h2>Benchmark: same decisions, a fraction of the context</h2>
+<div class="barlab"><span>Baseline stuffing</span><span>929,976 tok</span></div>
+<div class="bar"><i class="base"></i></div>
+<div class="barlab"><span>REDLINE + Meko slice</span><span>25,886 tok</span></div>
+<div class="bar"><i class="meko"></i></div>
+<div class="row">
+<div class="card"><div class="n green">−97.2%</div><div class="l">context tokens (median of 3 runs, 14 synthetic contests)</div></div>
+<div class="card"><div class="n">100% = 100%</div><div class="l">decision accuracy vs answer key, both modes</div></div>
+<div class="card"><div class="n">3 · 4 · 7</div><div class="l">ENTER · ASK · SKIP — identical decisions</div></div>
+</div>
+<p>Tokens estimated as <code>ceil(chars/4)</code> of the exact context string each agent receives —
+an estimate of LLM input cost, not billing. Raw results: <code>results/benchmark.json</code>.</p>
+</section>
+
+<section class="slide">
+<h2>Learning loop: miss once, never again</h2>
+<div class="steps">
+<div class="step"><div class="no">STEP 1</div><h3>A fresh pipeline misses a new trap</h3>
+<p>"Exclusive perpetual rights" is not in the rulebook. Decision: <b class="green">ENTER</b>. That is the miss.</p></div>
+<div class="step"><div class="no">STEP 2</div><h3>The lesson is written to memory</h3>
+<p>A reviewer flags the clause; <code>memory_add</code> stores it as private memory.</p></div>
+<div class="step"><div class="no">STEP 3</div><h3>Promotion makes it shared</h3>
+<p><code>memory_promote</code> moves it into shared knowledge every agent retrieves.</p></div>
+<div class="step"><div class="no">STEP 4</div><h3>A stranger agent catches it</h3>
+<p>Brand-new session, different wording, <code>context_search</code> recalls the lesson: <b class="red">SKIP</b>.</p></div>
+</div>
+<p style="margin-top:34px;font-size:34px">Shared memory improves <b>quality</b>, not just cost.</p>
+</section>
+
+<section class="slide">
+<h2>Live on Meko Cloud — verified, not mocked</h2>
+<p>Datapack <code>redline-contextcon-yousemite1226</code> on a free Meko account.
+Full sequence ran against the live MCP server with <b>zero errors</b>:</p>
+<div class="seq">conversation_create → <b>memory_add ×5</b> → <b>memory_promote</b> (5 inserted)
+→ <b>context_search</b> recalled the rights lesson, top hit score <b>0.65</b>
+→ <b>artifact_put</b> benchmark.json (7,367 bytes) → <b>track_token_usage</b> recorded
+→ conversation_add_message accepted</div>
+<div class="row">
+<div class="card"><div class="n green">7</div><div class="l">memories in the datapack (console, 2026-12-27)</div></div>
+<div class="card"><div class="n green">5</div><div class="l">collective-memory entries after promotion</div></div>
+<div class="card"><div class="n green">1</div><div class="l">artifact: benchmark.json · plus 1 conversation thread</div></div>
+</div>
+<p>A unique-marker memory written fresh was recalled by <code>context_search</code> seconds later —
+fresh writes are retrievable. Raw logs: <code>results/meko-live.json</code>,
+<code>results/meko-marker-recall.json</code>.</p>
+</section>
+
+
+<section class="slide">
+<h2 style="margin-bottom:20px">The app judges actually open</h2>
+<img src="../screenshots/05-app-hero-v3.png" style="width:100%;height:600px;object-fit:cover;object-position:top;border:2px solid var(--line);border-radius:18px">
+<p style="margin-top:22px;font-size:27px">Fixture mode, labelled as such — no account needed to replay every decision.
+Same datapack shape as the live one.</p>
+</section>
+
+<section class="slide">
+<h2>Raw live-run log, shipped in the repo</h2>
+<div class="arch" style="font-size:26px;line-height:1.7"><span class="green">memory_promote</span> → inserted_ids: 5 · updated: 0 · not_found: 0
+<span class="green">context_search</span> → top hit score 0.655
+  "REDLINE lesson: a perpetual, exclusive, irrevocable transfer
+   of all rights in the work is a trap; SKIP even when entry is free."
+<span class="green">artifact_put</span> → benchmark.json · 7,367 bytes · stored_in: db
+<span class="green">track_token_usage</span> → recorded: true
+<span class="green">conversation_add_message</span> → status: accepted
+<span class="green">marker check</span> → fresh memory recalled by context_search (5 hits)</div>
+<p style="margin-top:24px">Console read-only check, 2026-12-27: <b>1 datapack · 7 memories ·
+5 collective-memory entries · 1 artifact · 1 conversation</b>.
+Full logs: <code>results/meko-live.json</code>, <code>results/meko-marker-recall.json</code>.</p>
+</section>
+
+<section class="slide">
+<h2>Every part of Meko, doing a job</h2>
+<table>
+<tr><th>Datapack part</th><th>Meko tool</th><th>Job in REDLINE</th></tr>
+<tr><td><b>Conversations</b></td><td><code>conversation_create / add_message</code></td><td>Scout runs + reasoning, replayable</td></tr>
+<tr><td><b>Memory</b></td><td><code>memory_add</code></td><td>Private lesson, tagged by trap signal</td></tr>
+<tr><td><b>Learning</b></td><td><code>memory_promote</code></td><td>Lesson becomes shared knowledge</td></tr>
+<tr><td><b>Knowledge</b></td><td><code>context_search</code></td><td>Red-line rulebook as retrievable entries</td></tr>
+<tr><td><b>Artifacts</b></td><td><code>artifact_put</code></td><td>Benchmark + decision reports, content-addressed</td></tr>
+<tr><td><b>Decision traces</b></td><td>turns + <code>track_token_usage</code></td><td>Evidence clause, rule IDs, token cost</td></tr>
+<tr><td><b>Postgres</b></td><td>AMP database (deployment)</td><td><code>contest_ledger</code>: query SQL, don't re-read prose</td></tr>
+</table>
+</section>
+
+<section class="slide">
+<h2>Limitations, stated plainly</h2>
+<ul>
+<li><b>Deterministic policy agents, no LLM called.</b> Token figures measure the context that
+<i>would</i> be sent. Put an LLM in each seat: the context engineering doesn't change.</li>
+<li><b>Synthetic data</b> — 14 fictional contests with a hidden answer key; no real contest or private data.</li>
+<li><b>Pattern-based signal extraction</b>, exact on this set by construction;
+real pages need an LLM extractor — precisely where the retrieved slice pays off.</li>
+<li><b>Ledger simulated locally</b> (same schema); AMP Postgres in deployment.
+The web app also keeps a labelled fixture mode so judges need no account.</li>
+</ul>
+<p style="font-size:40px;color:var(--text);margin-top:20px">REDLINE — same decisions, 97.2% less context,
+and a trap learned once is never fallen for again.</p>
+</section>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+slides.forEach((s,k)=>{const d=document.createElement('div');d.className='pg';d.textContent=(k+1)+' / '+slides.length;s.appendChild(d);
+const t=document.createElement('div');t.className='kicker';t.textContent='REDLINE · CONTEXTCON THEME 08';s.appendChild(t);});
+let i=Math.max(0,Math.min(slides.length-1,(parseInt(location.hash.slice(1))||1)-1));
+slides[i].classList.add('on');
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')i=Math.min(slides.length-1,i+1);if(e.key==='ArrowLeft')i=Math.max(0,i-1);
+slides.forEach((s,k)=>s.classList.toggle('on',k===i));});
+</script></body></html>
