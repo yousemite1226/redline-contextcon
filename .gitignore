@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# results/benchmark.json is kept: raw benchmark evidence
+demo/*.mp4
+demo/frames-*/
+demo/slides-*/
+demo/shots/
+WORK-ORDER-*.md
