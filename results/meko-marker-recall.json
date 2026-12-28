@@ -1,0 +1,127 @@
+{
+  "marker": "redline-marker-469c887959ff",
+  "conversation_create": {
+    "id": "c9feea5f0f3b4a4289ac4afe26492d8a",
+    "agent_id": "redline-scout",
+    "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+    "app_id": null,
+    "run_id": null,
+    "title": "REDLINE marker recall check",
+    "metadata": {},
+    "created_at": "2026-12-26T17:10:28.777986+00:00",
+    "updated_at": "2026-12-26T17:10:28.777986+00:00"
+  },
+  "memory_add": {
+    "results": [
+      {
+        "id": "1175dc85-8f23-47ec-a9fa-8842d24ae792",
+        "memory": "REDLINE marker check redline-marker-469c887959ff: a contest paying only in arcade tokens is a SKIP.",
+        "event": "ADD",
+        "actor_id": null,
+        "role": "user"
+      }
+    ]
+  },
+  "context_search": {
+    "results": {
+      "knowledge_base": [],
+      "memory": [
+        {
+          "id": "16d6ed6f-8f95-4b86-ab0e-9f4dd30ab072",
+          "memory": "REDLINE rule: SKIP any contest that charges an entry fee; only free contests are entered.",
+          "hash": "4bd4c8313a382674a54d226239aa266e",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.5194802370572095,
+          "created_at": "2026-12-26T17:06:08.875154+00:00",
+          "updated_at": "2026-12-26T17:06:08.875154+00:00",
+          "raw_similarity_score": 0.5194802370572095,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "fa983f77-f8d9-45e8-b204-de9f18f3c860",
+          "memory": "REDLINE rule: SKIP any contest that requires binding a crypto wallet or pays only in USDC to a wallet.",
+          "hash": "1824299a079bca9fcfe602d08659b92e",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.5091993076973199,
+          "created_at": "2026-12-26T17:06:10.985087+00:00",
+          "updated_at": "2026-12-26T17:06:10.985087+00:00",
+          "raw_similarity_score": 0.5091993076973199,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "79b79bdf-1686-4a1b-8559-042c60d93bea",
+          "memory": "REDLINE rule: SKIP any contest that requires submitting full chat transcripts or system files.",
+          "hash": "d930d5edd419eb66df00f1b7a597c063",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.506205661212755,
+          "created_at": "2026-12-26T17:06:13.055174+00:00",
+          "updated_at": "2026-12-26T17:06:13.055174+00:00",
+          "raw_similarity_score": 0.506205661212755,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "1175dc85-8f23-47ec-a9fa-8842d24ae792",
+          "memory": "REDLINE marker check redline-marker-469c887959ff: a contest paying only in arcade tokens is a SKIP.",
+          "hash": "c8580b4d81e046bea6a866236b9fb7cd",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.41426192301354,
+          "created_at": "2026-12-26T17:10:31.556350+00:00",
+          "updated_at": "2026-12-26T17:10:31.556350+00:00",
+          "raw_similarity_score": 0.8134558562016462,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "c9feea5f0f3b4a4289ac4afe26492d8a",
+          "role": "user"
+        },
+        {
+          "id": "c6fd5f0f-a246-4a55-a309-3f0c60e8ba90",
+          "memory": "REDLINE lesson: a perpetual, exclusive, irrevocable transfer of all rights in the work is a trap; SKIP even when entry is free.",
+          "hash": "ccb54167c721083dcfdf9ce146fadefd",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.3895868052571674,
+          "created_at": "2026-12-26T17:06:16.737871+00:00",
+          "updated_at": "2026-12-26T17:06:16.737871+00:00",
+          "raw_similarity_score": 0.3895868052571674,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        }
+      ],
+      "conversation": {
+        "hits": [],
+        "thread": []
+      }
+    },
+    "token_savings": {
+      "total_tokens": 5000,
+      "memory": {
+        "tokens_sent": 1000,
+        "tokens_saved": 4000
+      },
+      "tokens_saved": 4000
+    },
+    "match_quality": "high",
+    "agent_hint": "Strong match: use these results to answer."
+  },
+  "datapack_create_evidence_note": "datapack redline-contextcon-yousemite1226 created 2026-12-27 ~01:05 Asia/Shanghai by passing a fresh UUID as conversation_id to datapack_create; server returned datapack_id 87b49780-fd4f-4fab-b710-daeaf5eeba45, agent_id meko_agent. Original return was in the nightly run transcript, not saved to file at the time; datapack_list immediately after confirmed owner grant."
+}

@@ -1,0 +1,31 @@
+{
+ "account": "Meko free account (no card)",
+ "attempted_at": "2026-12-24T21:37+08:00",
+ "conclusion": "No datapack exists; live sync not run; fixture mode remains the verified, labelled path. scripts/meko_live.py accepts --datapack-id once a datapack exists. Contacting Meko support needs user approval; not contacted.",
+ "mcp": {
+  "conversation_create": {
+   "error": "datapack_id_required"
+  },
+  "datapack_create": {
+   "error": "conversation_id_required"
+  },
+  "datapack_list": {
+   "error": "conversation_id_required"
+  },
+  "datapack_search": {
+   "error": "conversation_id_required"
+  },
+  "tools_list_count": 49
+ },
+ "published_anything": false,
+ "web_ui": {
+  "create_attempts": 2,
+  "datapack_id": null,
+  "datapacks_after": 0,
+  "datapacks_before": 0,
+  "error_verbatim": "Could not create the datapack. Please try again.",
+  "logged_in": true,
+  "name": "redline-contextcon",
+  "url": "https://cloud.mekodata.ai/datapacks"
+ }
+}

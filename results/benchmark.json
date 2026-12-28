@@ -1,0 +1,298 @@
+{
+  "generatedAt": "2026-12-24T01:45:55.845Z",
+  "method": "Context tokens estimated as ceil(chars/4) of the exact context string each of the 4 agents would receive per contest. Baseline: every agent receives all 14 full briefs + full rulebook + growing decision history. Meko mode: each agent receives the contest's decisive sections + top retrieved datapack entries + a short handoff. Same deterministic decision logic both modes; accuracy scored against the answer key. Estimate, not LLM billing.",
+  "rounds": [
+    {
+      "round": 1,
+      "contests": 14,
+      "baselineTokens": 929976,
+      "mekoTokens": 25886,
+      "savedPct": 97.2,
+      "baselineAccuracy": 1,
+      "mekoAccuracy": 1,
+      "decisions": [
+        {
+          "id": "pixelforge-jam",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "mystery-prize-lab",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "nordic-climate-hack",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "verified-creator-awards",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "promptproof-challenge",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "brandstory-open",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "retro-console-jam",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "eligible-countries-cup",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "chainquest-buildathon",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "tiny-tools-trophy",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "neon-nft-showdown",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "aurora-agent-cup",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "summit-hack-finals",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "open-ledger-awards",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "contests": 14,
+      "baselineTokens": 929928,
+      "mekoTokens": 25886,
+      "savedPct": 97.2,
+      "baselineAccuracy": 1,
+      "mekoAccuracy": 1,
+      "decisions": [
+        {
+          "id": "pixelforge-jam",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "brandstory-open",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "nordic-climate-hack",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "retro-console-jam",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "neon-nft-showdown",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "chainquest-buildathon",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "mystery-prize-lab",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "aurora-agent-cup",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "verified-creator-awards",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "eligible-countries-cup",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "promptproof-challenge",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "tiny-tools-trophy",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "open-ledger-awards",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "summit-hack-finals",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "contests": 14,
+      "baselineTokens": 930292,
+      "mekoTokens": 25886,
+      "savedPct": 97.2,
+      "baselineAccuracy": 1,
+      "mekoAccuracy": 1,
+      "decisions": [
+        {
+          "id": "summit-hack-finals",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "chainquest-buildathon",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "promptproof-challenge",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "retro-console-jam",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "mystery-prize-lab",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "brandstory-open",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "verified-creator-awards",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "aurora-agent-cup",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "eligible-countries-cup",
+          "expected": "ASK",
+          "baseline": "ASK",
+          "meko": "ASK"
+        },
+        {
+          "id": "nordic-climate-hack",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "neon-nft-showdown",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "tiny-tools-trophy",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        },
+        {
+          "id": "pixelforge-jam",
+          "expected": "SKIP",
+          "baseline": "SKIP",
+          "meko": "SKIP"
+        },
+        {
+          "id": "open-ledger-awards",
+          "expected": "ENTER",
+          "baseline": "ENTER",
+          "meko": "ENTER"
+        }
+      ]
+    }
+  ],
+  "median": {
+    "baselineTokens": 929976,
+    "mekoTokens": 25886,
+    "savedPct": 97.2,
+    "baselineAccuracy": 1,
+    "mekoAccuracy": 1
+  }
+}

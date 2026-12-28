@@ -1,0 +1,199 @@
+{
+  "datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45",
+  "conversation_create": {
+    "id": "ddacf1a5fc934d6f828580c4d4ca9c4d",
+    "agent_id": "redline-scout",
+    "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+    "app_id": null,
+    "run_id": null,
+    "title": "REDLINE ContextCon live run",
+    "metadata": {},
+    "created_at": "2026-12-26T17:07:05.280932+00:00",
+    "updated_at": "2026-12-26T17:07:05.280932+00:00"
+  },
+  "memory_add": [
+    {
+      "results": [
+        {
+          "id": "8f653618-55ef-480c-9185-b19a84e9c5d5",
+          "memory": "REDLINE rule: SKIP any contest that charges an entry fee; only free contests are entered.",
+          "event": "ADD",
+          "actor_id": null,
+          "role": "user"
+        }
+      ]
+    },
+    {
+      "results": [
+        {
+          "id": "a337e779-d7a9-4234-8ecc-57e676397c7e",
+          "memory": "REDLINE rule: SKIP any contest that requires binding a crypto wallet or pays only in USDC to a wallet.",
+          "event": "ADD",
+          "actor_id": null,
+          "role": "user"
+        }
+      ]
+    },
+    {
+      "results": [
+        {
+          "id": "bfa29b83-a6fa-4dd0-995c-be35f7067cb0",
+          "memory": "REDLINE rule: SKIP any contest that requires submitting full chat transcripts or system files.",
+          "event": "ADD",
+          "actor_id": null,
+          "role": "user"
+        }
+      ]
+    },
+    {
+      "results": [
+        {
+          "id": "c04d4dcd-97d7-485d-a553-af007932eba4",
+          "memory": "REDLINE rule: ASK the human when prize payout method is unstated or eligibility for mainland China is unclear.",
+          "event": "ADD",
+          "actor_id": null,
+          "role": "user"
+        }
+      ]
+    },
+    {
+      "results": [
+        {
+          "id": "f9f16b15-cfbb-4f17-93e2-ec8dbb9970b2",
+          "memory": "REDLINE lesson: a perpetual, exclusive, irrevocable transfer of all rights in the work is a trap; SKIP even when entry is free.",
+          "event": "ADD",
+          "actor_id": null,
+          "role": "user"
+        }
+      ]
+    }
+  ],
+  "memory_promote": {
+    "inserted_ids": [
+      "f9f16b15-cfbb-4f17-93e2-ec8dbb9970b2",
+      "c04d4dcd-97d7-485d-a553-af007932eba4",
+      "bfa29b83-a6fa-4dd0-995c-be35f7067cb0",
+      "a337e779-d7a9-4234-8ecc-57e676397c7e",
+      "8f653618-55ef-480c-9185-b19a84e9c5d5"
+    ],
+    "updated_ids": [],
+    "not_found_ids": []
+  },
+  "context_search": {
+    "results": {
+      "knowledge_base": [],
+      "memory": [
+        {
+          "id": "c6fd5f0f-a246-4a55-a309-3f0c60e8ba90",
+          "memory": "REDLINE lesson: a perpetual, exclusive, irrevocable transfer of all rights in the work is a trap; SKIP even when entry is free.",
+          "hash": "ccb54167c721083dcfdf9ce146fadefd",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.6546363191317,
+          "created_at": "2026-12-26T17:06:16.737871+00:00",
+          "updated_at": "2026-12-26T17:06:16.737871+00:00",
+          "raw_similarity_score": 0.6546363191317,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "16d6ed6f-8f95-4b86-ab0e-9f4dd30ab072",
+          "memory": "REDLINE rule: SKIP any contest that charges an entry fee; only free contests are entered.",
+          "hash": "4bd4c8313a382674a54d226239aa266e",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.6150675173253296,
+          "created_at": "2026-12-26T17:06:08.875154+00:00",
+          "updated_at": "2026-12-26T17:06:08.875154+00:00",
+          "raw_similarity_score": 0.6150675173253296,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "79b79bdf-1686-4a1b-8559-042c60d93bea",
+          "memory": "REDLINE rule: SKIP any contest that requires submitting full chat transcripts or system files.",
+          "hash": "d930d5edd419eb66df00f1b7a597c063",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.5020008740480453,
+          "created_at": "2026-12-26T17:06:13.055174+00:00",
+          "updated_at": "2026-12-26T17:06:13.055174+00:00",
+          "raw_similarity_score": 0.5020008740480453,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "fa983f77-f8d9-45e8-b204-de9f18f3c860",
+          "memory": "REDLINE rule: SKIP any contest that requires binding a crypto wallet or pays only in USDC to a wallet.",
+          "hash": "1824299a079bca9fcfe602d08659b92e",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.48650275525814013,
+          "created_at": "2026-12-26T17:06:10.985087+00:00",
+          "updated_at": "2026-12-26T17:06:10.985087+00:00",
+          "raw_similarity_score": 0.48650275525814013,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        },
+        {
+          "id": "23f5912e-f2da-4699-9e3f-7011e6fba31a",
+          "memory": "REDLINE rule: ASK the human when prize payout method is unstated or eligibility for mainland China is unclear.",
+          "hash": "3b289dbf2e951061bc02bfa1f99bff3d",
+          "metadata": {
+            "meko_datapack_id": "87b49780-fd4f-4fab-b710-daeaf5eeba45"
+          },
+          "score": 0.36922541723219904,
+          "created_at": "2026-12-26T17:06:14.739532+00:00",
+          "updated_at": "2026-12-26T17:06:14.739532+00:00",
+          "raw_similarity_score": 0.36922541723219904,
+          "user_id": "0f74b87b-4395-4849-b664-3c1cf69083cc",
+          "agent_id": "redline-auditor",
+          "run_id": "e57b0b03690b4ab0a66e0015f4f5ba8e",
+          "role": "user"
+        }
+      ],
+      "conversation": {
+        "hits": [],
+        "thread": []
+      }
+    },
+    "token_savings": {
+      "total_tokens": 5000,
+      "memory": {
+        "tokens_sent": 1000,
+        "tokens_saved": 4000
+      },
+      "tokens_saved": 4000
+    },
+    "match_quality": "mid",
+    "agent_hint": "Partial match: use these results, and tell the user what is missing."
+  },
+  "artifact_put": {
+    "artifact_id": "18b9b906-cf2f-469a-a0c1-6674b56f7d9a",
+    "content_hash": "3f5ba4c2e51da068bd187173631f9675ed9571d0069707991a1df803f8a429ce",
+    "filename": "benchmark.json",
+    "content_type": "application/json",
+    "size_bytes": 7367,
+    "stored_in": "db"
+  },
+  "track_token_usage": {
+    "recorded": true
+  },
+  "conversation_add_message": {
+    "status": "accepted",
+    "message_id": "91681a84700575e79b4aea5898162f90",
+    "conversation_id": "ddacf1a5fc934d6f828580c4d4ca9c4d"
+  }
+}
